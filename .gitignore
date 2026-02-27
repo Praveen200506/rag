@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+data/chroma/
+data/extracted_images/
+sample_documents/*
+!sample_documents/.gitkeep

@@ -1,0 +1,3 @@
+setup: pip install -r requirements.txt
+pretest: python scripts/generate_sample_documents.py && python -c "from src.api.main import ingest_directory; ingest_directory('sample_documents')"
+test: pytest tests/
